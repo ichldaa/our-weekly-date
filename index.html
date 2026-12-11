@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Weekly Date 💗</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container py-5">
+
+        <!-- HEADER -->
+        <header class="text-center mb-5">
+            <h1 class="main-title">Our Weekly Date 💗</h1>
+            <p class="subtitle">A little spin, a little love, and our weekly story.</p>
+            <span class="love-badge">♡ Made for two ♡</span>
+        </header>
+
+        <!-- SPIN SECTION -->
+        <section class="spin-card text-center mx-auto">
+
+            <p class="section-label">THIS WEEK'S LUCKY SPIN</p>
+
+            <h2>Let's Spin! 🎀</h2>
+
+            <p class="text-muted">
+                Mari tentukan budget jajan minggu ini!
+            </p>
+
+            <div class="wheel-container">
+                <div class="pointer">▼</div>
+                <div class="wheel" id="wheel">
+                </div>
+            </div>
+
+            <h3 class="result-label">Hasil Spin</h3>
+
+            <div class="result-box" id="result">
+                Rp 0
+            </div>
+
+            <button class="spin-button" id="spinButton">
+                PUTAR SEKARANG 💗
+            </button>
+
+        </section>
+
+
+<!-- RIWAYAT SPIN -->
+<section class="history-card mx-auto mt-5">
+
+    <div class="text-center mb-4">
+        <h2>Our Spin History 💕</h2>
+        <p class="text-muted">
+            Semua cerita jajan mingguan kita.
+        </p>
+    </div>
+
+    <div class="monthly-summary">
+        <p>Total Pengeluaran Bulan Ini</p>
+        <h2 id="monthlyTotal">Rp 0</h2>
+    </div>
+
+    <div class="history-info">
+        <div>
+            <span>Total Spin</span>
+            <h4 id="totalSpin">0</h4>
+        </div>
+
+        <div>
+            <span>Minggu Ini</span>
+            <h4 id="weeklyStatus">Belum Spin</h4>
+        </div>
+    </div>
+
+    <h5 class="mt-4 mb-3">Riwayat Mingguan</h5>
+
+    <div id="historyList">
+        <p class="empty-history">
+            Belum ada riwayat spin 💗
+        </p>
+    </div>
+
+</section>
+
+
+        <!-- FOOTER -->
+        <footer class="text-center mt-5">
+            <p>Made with love, for our little moments ♡</p>
+        </footer>
+
+    </div>
+
+<!-- Library Supabase -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- Koneksi Supabase -->
+<script src="js/supabase.js"></script>
+
+<!-- JavaScript utama -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
